@@ -1,5 +1,8 @@
 # 蠟燭圖形態辨識工具 DAVID888
 
+> [!NOTE]
+> **核心平台整合公告**：本工具的 61 種標準 TA-Lib K 線蠟燭形態辨識引擎已正式反哺整合至核心量化平台 **[888 Stock Quant Platform (`stockdata.david888.com`)](https://stockdata.david888.com/)**（API：`GET /api/v1/market/patterns/{ticker}` 與 `/api/v1/market/patterns/catalog`）。本倉庫保留為輕量獨立 Gradio 視覺化工具，並已升級至官方靜態連結 wheel **`TA-Lib >= 0.8.4`**（免編譯 C 原始碼）。
+
 此工具透過 `yfinance` 提取股票數據，並使用 `TA-Lib` 識別股票的蠟燭圖形態，生成詳細的結果，包括圖表和檢測到的形態列表。
 
 ---
